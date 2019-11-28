@@ -12,7 +12,7 @@ This is a beginning programming project so learning to build through Python is m
 ### [Spotter v3.0.5 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/6) 
 ### [Spotter v3.1.0 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/8)
 ## Spotter Base v4.x Digital HF/VHF communication protocol integration
-### [Spotter v4.0 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/4)
+### [Spotter v4.25: Amsat/APRS integration](https://github.com/blacklabscorp/Spotter-Amrron/projects/4)
 ### Spotter v4.5 features: OpenSpot2 integration with DMR
 ### Spotter v4.75 features: OpenSpot2 integration with Dstar
 
