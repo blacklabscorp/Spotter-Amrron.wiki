@@ -4,10 +4,10 @@ Disclaimer:
 This is a beginning programming project so learning to build through Python is my primary goal and supporting efforts of a great emergency radio network effort;  It is open source for your development and improve upon the coded modules to forward the design to it's targets.  While it's open source for you to take and do as you see fit, I am restricting contribution to Amrron Corp members.  If your interested in contributing please key exchange me at the following email: romeo_07@unseen.is
 
 ## [Spotter Base Station v1.x: Field Base station](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v1.0-Base-Station-application)
-### [Spotter v1.0 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/1)
-### [Spotter v1.5 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/5)
+### [Spotter v1.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/1)
+### [Spotter v1.50 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/5)
 ## [Spotter Base Station v2.x: Field/Remote sensor data collection](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v2.0-Spotter:)
-### [Spotter v2.0 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/7)
+### [Spotter v2.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/7)
 ## [Spotter Base Station v3.x: Field/Cloud aggregations & dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.x-Spotter-Base:-Field-Cloud-aggregations-and-visualization-tier)
 ### [Spotter v3.25 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/6) 
 ### [Spotter v3.50 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/8)
