@@ -8,12 +8,12 @@ This is a beginning programming project so learning to build through Python is m
 ### [Spotter v1.5 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/5)
 ## [Spotter Base Station v2.x: Field/Remote sensor data collection](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v2.0-Spotter:)
 ### [Spotter v2.0 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/7)
-## [Spotter Base Station v3.0: Field/Cloud aggregations & dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.x-Spotter-Base:-Field-Cloud-aggregations-and-visualization-tier)
-### [Spotter v3.0.5 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/6) 
-### [Spotter v3.1.0 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/8)
+## [Spotter Base Station v3.x: Field/Cloud aggregations & dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.x-Spotter-Base:-Field-Cloud-aggregations-and-visualization-tier)
+### [Spotter v3.25 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/6) 
+### [Spotter v3.50 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/8)
 ## Spotter Base v4.x Digital HF/VHF communication protocol integration
 ### [Spotter v4.25: Amsat/APRS integration](https://github.com/blacklabscorp/Spotter-Amrron/projects/4)
-### Spotter v4.5 features: OpenSpot2 integration with DMR
+### Spotter v4.50 features: OpenSpot2 integration with DMR
 ### Spotter v4.75 features: OpenSpot2 integration with Dstar
 
 
