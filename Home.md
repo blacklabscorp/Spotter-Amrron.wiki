@@ -4,7 +4,7 @@ The primary goal of these utilities is to streamline and facilitate a more autom
 ## [Spotter Base Station v1.x: Field Base station](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v1.0-Base-Station-application)
 ### [Spotter v1.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/1)
 ### [Spotter v1.50 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/5)
-## [Spotter v2.0: Field/Remote sensor data collection] (https://github.com/blacklabscorp/Spotter-Amrron/wiki/v2.0-Spotter:-Field-Remote-sensor-data-collection)]
+## Spotter v2.0: Field/Remote sensor data collection (https://github.com/blacklabscorp/Spotter-Amrron/wiki/v2.0-Spotter:-Field-Remote-sensor-data-collection)]
 ### [Spotter v2.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/7)
 ## [Spotter Base Station v3.x: Field/Cloud aggregations & dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.x-Spotter-Base:-Field-Cloud-aggregations-and-visualization-tier)
 ### [Spotter v3.25 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/6) 
