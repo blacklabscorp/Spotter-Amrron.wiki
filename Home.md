@@ -3,9 +3,9 @@ Welcome to the Spotter-Amrron wiki!
 Disclaimer:
 This is a beginning programming project so learning to build through Python is my primary goal and supporting efforts of a great emergency radio network effort;  It is open source for your development and improve upon the coded modules to forward the design to it's targets.  While it's open source for you to take and do as you see fit, I am restricting contribution to Amrron Corp members.  If your interested in contributing please key exchange me at the following email: romeo_07@unseen.is
 
-v1.0 Base station target implementation
-v2.0 Remote collection station 
-v3.0 IOT collection and plotting of reported events.
+* v1.0 Base station target implementation
+* v2.0 Remote collection station
+* v3.0 IOT collection and plotting of reported events
 
 **Initial Module upload**
 Initial upload had an errant default file with keys in it, this has since been pulled and _copy dummy files without variables was checked in.  Key file was already separated as these have the API keys to protect, they will be moved into env variables alternatively.  Thanks to my Alpha testers for that lesson of checking for errant files before check-in.
