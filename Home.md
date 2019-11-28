@@ -3,6 +3,9 @@ Welcome to the Spotter
 Disclaimer:
 This is a beginning programming project, so learning to build through Python is my primary goal, but should result in some useful utilities for emergency radio operators.  While it's open source for you to take and do as you see fit, I am restricting contribution to Amrron Corp members.  If your interested in contributing please key exchange me at the following email: romeo_07@unseen.is
 
+Purpose:
+The primary goal of these utilities is to streamline and facilitate a more automated construction of Spot Report for emergency communication networks.  As these are primarily digital text transmissions the goal is concise, structured communication messaging, the content shouldn't change by method but the formatting likely will based on the communication method or tools used.
+
 ## [Spotter Base Station v1.x: Field Base station](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v1.0-Base-Station-application)
 ### [Spotter v1.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/1)
 ### [Spotter v1.50 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/5)
