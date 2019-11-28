@@ -5,6 +5,6 @@ This is a beginning programming project so learning to build through Python is m
 
 * [Spotter Base Station v1.0: Initial Base station](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v1.0-Base-Station-application)
 * [Spotter Base Station v2.0 Field-Remote-sensor-data-collection](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v2.0-Spotter:)
-* [Spotter Base Station v3.0 Field/Cloud aggregations/dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.0-Spotter-Base:-Field-Cloud-aggregations-and-visualization-tier) Field and cloud aggregation/dashboards
+* [Spotter Base Station v3.0 Field/Cloud aggregations/dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.0-Spotter-Base:Field-Cloud-aggregations-and-visualization-tier)
 
 
