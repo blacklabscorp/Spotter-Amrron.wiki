@@ -1,5 +1,5 @@
 Purpose:
-The primary goal of these utilities is to streamline and facilitate a more automated construction of Spot Reports for emergency communication teams.  As these are primarily digital text transmissions, the goal is concise, structured communication messaging.  Content will generally remain consistent but different communication methods or programs will require reformatting for transmission (similar to message transformation patterns).
+The primary goal of these utilities is to streamline and facilitate a more automated construction of Spot Reports for emergency communication teams.  As these are primarily digital text transmissions, the goal is concise, structured communication messaging.  Content will generally remain consistent but different communication methods or programs will require reformatting for retransmission (similar to message transformation patterns).
 
 ## [Spotter Base Station v1.x: Field Base station](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v1.0-Base-Station-application)
 ### [Spotter v1.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/1)
