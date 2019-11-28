@@ -1,5 +1,3 @@
-Welcome to the Spotter
-
 Purpose:
 The primary goal of these utilities is to streamline and facilitate a more automated construction of Spot Reports for emergency communication organizations.  As these are primarily digital text transmissions, the goal is concise, structured communication messaging, while content is consistent, different method or applications will likely need reformatting for transmission (similar to message transformation).
 
