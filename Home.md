@@ -8,7 +8,7 @@ The primary goal of these utilities is to streamline and facilitate a more autom
 ### [Spotter v2.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/7)
 ## [Spotter Base Station v3.x: Field/Cloud aggregations & dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.x-Spotter-Base:-Field-Cloud-aggregations-and-visualization-tier)
 
-# ### **SigCen Weather Dashboards**
+# **SigCen Weather Dashboards**
 
 ## ## SigCen Weather Dashboards (via Wifi/MQTT)
 Computer or Display Trend view
