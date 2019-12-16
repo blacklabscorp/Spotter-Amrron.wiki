@@ -8,7 +8,7 @@ The primary goal of these utilities is to streamline and facilitate a more autom
 ### [Spotter v2.00 features](https://github.com/blacklabscorp/Spotter-Amrron/projects/7)
 ## [Spotter Base Station v3.x: Field/Cloud aggregations & dashboards](https://github.com/blacklabscorp/Spotter-Amrron/wiki/v3.x-Spotter-Base:-Field-Cloud-aggregations-and-visualization-tier)
 
-# ### SigCen Weather Dashboards
+# ### **SigCen Weather Dashboards**
 
 ## ## SigCen Weather Dashboards (via Wifi/MQTT)
 Computer or Display Trend view
@@ -34,7 +34,7 @@ If Internet is available then these can also be sent up to ## ## Adafruit.io for
 If Internet, LoRa devices for central reporting in to Tago.io via LoRa Gateway/LoRaWan (TheThingNetwork); if no internet I will redirect back locally to Grafana
 
 
-# ### **LoRa based Dashboards**
+**# ### **LoRa based Dashboards****
 
 ## ## Device#1 (in car)
 [LoRa Weather (car)](https://admin.tago.io/dashboards/info/5ddf68b3279203001b372c5d)
