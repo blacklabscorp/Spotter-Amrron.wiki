@@ -12,7 +12,7 @@ The primary goal of these utilities is to streamline and facilitate a more autom
 
 ## ## SigCen Weather Dashboards (via Wifi/MQTT)
 Computer or Display Trend view
-
+![Spotter Base Trend](https://1drv.ms/u/s!AmOoj1nayk49jsIP0tjnVS-2CcrLyQ?e=a9NOaA)
 
 
 ## ## Mobile View (all Dials snapshot view)
