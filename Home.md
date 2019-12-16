@@ -34,7 +34,7 @@ If Internet is available then these can also be sent up to ## ## Adafruit.io for
 If Internet, LoRa devices for central reporting in to Tago.io via LoRa Gateway/LoRaWan (TheThingNetwork); if no internet I will redirect back locally to Grafana
 
 
-**# LoRa based Dashboards**
+# ### **LoRa based Dashboards**
 
 ## ## Device#1 (in car)
 [LoRa Weather (car)](https://admin.tago.io/dashboards/info/5ddf68b3279203001b372c5d)
